@@ -1,0 +1,254 @@
+{
+  "templates": {
+    "How-to Guide": {
+      "description": "Step-by-step instructional blueprint designed to take readers from fundamentals to practical execution.",
+      "recommended_word_range": [650, 1100],
+      "title_patterns": [
+        "How to Master {topic}: A Practical Step-by-Step Guide",
+        "Complete Guide to Implementing {topic} Effectively",
+        "How {topic} Works: Practical Steps for Real Results",
+        "Getting Started with {topic}: Core Concepts to Practice",
+        "A Proven Framework for Building {topic} Skills"
+      ],
+      "sections": [
+        {
+          "heading": "Why {topic} Matters Right Now",
+          "subsections": [
+            "Core Concepts Behind {kw1}",
+            "Key Benefits for Modern Teams"
+          ],
+          "role": "context"
+        },
+        {
+          "heading": "Prerequisites and Essential Tools for {topic}",
+          "subsections": [
+            "Foundational Skills and Readiness",
+            "Choosing the Right Workflow for {kw2}"
+          ],
+          "role": "preparation"
+        },
+        {
+          "heading": "Step-by-Step Implementation of {topic}",
+          "subsections": [
+            "Step 1: Define Clear Objectives Around {kw1}",
+            "Step 2: Build and Validate Your {kw2} Pipeline",
+            "Step 3: Measure Outcomes and Iterate"
+          ],
+          "role": "steps"
+        },
+        {
+          "heading": "Common Mistakes to Avoid in {topic}",
+          "subsections": [
+            "Pitfalls When Scaling {kw1}",
+            "Best Practices for Long-Term Reliability"
+          ],
+          "role": "pitfalls"
+        },
+        {
+          "heading": "Conclusion and Next Steps",
+          "subsections": [],
+          "role": "conclusion"
+        }
+      ]
+    },
+    "Listicle": {
+      "description": "Structured, scannable breakdown of high-impact strategies, insights, or tools around a topic.",
+      "recommended_word_range": [600, 1000],
+      "title_patterns": [
+        "7 Key Insights Everyone Should Know About {topic}",
+        "Top Strategies for Better Results with {topic}",
+        "6 Proven Ways {topic} Improves Modern Workflows",
+        "The Essential Checklist for {topic} Success",
+        "5 Core Principles Behind Effective {topic}"
+      ],
+      "sections": [
+        {
+          "heading": "Understanding the Growing Impact of {topic}",
+          "subsections": [],
+          "role": "context"
+        },
+        {
+          "heading": "1. Establish a Strong Foundation in {kw1}",
+          "subsections": [
+            "Why Fundamentals Drive Consistency"
+          ],
+          "role": "point_1"
+        },
+        {
+          "heading": "2. Prioritize Measurable Outcomes Over Complexity",
+          "subsections": [
+            "Aligning {kw2} with Clear Metrics"
+          ],
+          "role": "point_2"
+        },
+        {
+          "heading": "3. Leverage Structured Workflows and Automation",
+          "subsections": [
+            "Reducing Manual Overhead in {topic}"
+          ],
+          "role": "point_3"
+        },
+        {
+          "heading": "4. Monitor Quality, Security, and Feedback Loops",
+          "subsections": [
+            "Continuous Review Practices"
+          ],
+          "role": "point_4"
+        },
+        {
+          "heading": "5. Scale Adoption Across Real-World Use Cases",
+          "subsections": [
+            "Turning {topic} Insights into Action"
+          ],
+          "role": "point_5"
+        },
+        {
+          "heading": "Final Takeaways",
+          "subsections": [],
+          "role": "conclusion"
+        }
+      ]
+    },
+    "Comparison": {
+      "description": "Balanced analytical breakdown comparing approaches, trade-offs, and selection criteria.",
+      "recommended_word_range": [700, 1150],
+      "title_patterns": [
+        "{topic}: Approaches, Trade-Offs, and Best Use Cases",
+        "Traditional vs. Modern {topic}: Which Delivers More Value?",
+        "Evaluating {topic} Options: A Practical Breakdown",
+        "{topic} Compared: Speed, Cost, and Scalability",
+        "Choosing the Right {topic} Path for Your Goals"
+      ],
+      "sections": [
+        {
+          "heading": "Why Comparing {topic} Strategies Matters",
+          "subsections": [],
+          "role": "context"
+        },
+        {
+          "heading": "Core Approaches to {topic}",
+          "subsections": [
+            "Foundational Approach: Speed and Simplicity",
+            "Advanced Approach: Scale and {kw1} Precision"
+          ],
+          "role": "approaches"
+        },
+        {
+          "heading": "Head-to-Head Comparison Across Key Criteria",
+          "subsections": [
+            "Learning Curve and Implementation Effort",
+            "Performance, Accuracy, and {kw2} Flexibility",
+            "Maintenance Overhead and Total Cost"
+          ],
+          "role": "criteria"
+        },
+        {
+          "heading": "How to Choose the Right Option for Your Context",
+          "subsections": [
+            "When to Start Lean",
+            "When to Invest in Full-Scale {topic}"
+          ],
+          "role": "decision"
+        },
+        {
+          "heading": "Conclusion: Making a Confident Decision",
+          "subsections": [],
+          "role": "conclusion"
+        }
+      ]
+    },
+    "Informational": {
+      "description": "In-depth educational explainer covering definitions, mechanics, real-world applications, and future outlook.",
+      "recommended_word_range": [650, 1100],
+      "title_patterns": [
+        "What Is {topic}? Core Concepts and Real-World Uses",
+        "{topic} Explained: How It Works and Why It Matters",
+        "Guide to {topic}: Principles and Practical Impact",
+        "Understanding {topic}: A Clear Guide for Teams",
+        "Complete Overview of {topic} in Modern Work"
+      ],
+      "sections": [
+        {
+          "heading": "What Is {topic}?",
+          "subsections": [
+            "Core Definition and Scope",
+            "How {kw1} Connects to Everyday Practice"
+          ],
+          "role": "definition"
+        },
+        {
+          "heading": "How {topic} Works Under the Hood",
+          "subsections": [
+            "Key Building Blocks and Processes",
+            "The Role of {kw2} in Modern Systems"
+          ],
+          "role": "mechanics"
+        },
+        {
+          "heading": "Real-World Applications of {topic}",
+          "subsections": [
+            "High-Impact Industry Use Cases",
+            "Measurable Advantages and Limitations"
+          ],
+          "role": "applications"
+        },
+        {
+          "heading": "Emerging Trends and What Comes Next",
+          "subsections": [],
+          "role": "future"
+        },
+        {
+          "heading": "Summary and Key Takeaways",
+          "subsections": [],
+          "role": "conclusion"
+        }
+      ]
+    }
+  },
+  "tones": {
+    "Professional": {
+      "description": "Authoritative, executive-ready phrasing focused on clarity, evidence, and strategic value.",
+      "intro_lead": "Organizations across industries are increasingly prioritizing {topic} to strengthen operational resilience and deliver measurable impact.",
+      "transition_phrases": [
+        "From a strategic standpoint,",
+        "In practice, high-performing teams recognize that",
+        "Equally important is the need to ensure that",
+        "When evaluated rigorously,"
+      ],
+      "closing_lead": "Adopting a disciplined, metrics-driven approach to {topic} enables teams to turn technical capability into durable competitive advantage."
+    },
+    "Friendly": {
+      "description": "Warm, encouraging, and approachable language that keeps complex ideas welcoming and clear.",
+      "intro_lead": "If you have been curious about {topic} lately, you are definitely in good company—it is one of the most rewarding areas to explore today.",
+      "transition_phrases": [
+        "Here is where things get especially practical:",
+        "A helpful way to think about this is that",
+        "Once you see how the pieces fit together,",
+        "Another great thing to keep in mind is that"
+      ],
+      "closing_lead": "Starting small and staying curious is the best way to build real confidence with {topic}, one thoughtful step at a time."
+    },
+    "Educational": {
+      "description": "Structured, clear, and pedagogical explanations ideal for tutorials, study guides, and technical onboarding.",
+      "intro_lead": "To understand {topic} thoroughly, it helps to break the subject down into clear principles, repeatable workflows, and concrete examples.",
+      "transition_phrases": [
+        "To examine this concept more closely,",
+        "Building on the previous principle,",
+        "Notice how each component interacts:",
+        "For learners applying this concept,"
+      ],
+      "closing_lead": "Mastering {topic} comes down to connecting foundational theory with consistent hands-on practice and critical evaluation."
+    },
+    "Conversational": {
+      "description": "Engaging, direct, and relatable writing that speaks directly to the reader without sacrificing depth.",
+      "intro_lead": "Let's be honest: {topic} gets talked about everywhere right now, yet cutting through the noise to see what actually works can still feel tricky.",
+      "transition_phrases": [
+        "Think about what happens in day-to-day work:",
+        "So why does this detail matter so much?",
+        "At the end of the day,",
+        "Here is the real takeaway:"
+      ],
+      "closing_lead": "You do not need to overhaul everything overnight—pick one practical idea from this guide on {topic}, test it in your own workflow, and refine from there."
+    }
+  }
+}
